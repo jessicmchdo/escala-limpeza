@@ -417,19 +417,19 @@
         "qui_sex_sab": "FOLGA"
       },
       "LOTERYA": {
-        "dom_seg_ter": "Geladeira",
-        "qui_sex_sab": "FOLGA"
+        "dom_seg_ter": "FOLGA",
+        "qui_sex_sab": "Área traseira da casa"
       },
       "KOMIXÃO": {
         "dom_seg_ter": "FOLGA",
         "qui_sex_sab": "Garagem"
       },
       "NAMOITA": {
-        "dom_seg_ter": "Sala e copa",
+        "dom_seg_ter": "Lavanderia",
         "qui_sex_sab": "Sala e copa"
       },
       "NAZARÉ": {
-        "dom_seg_ter": "FOLGA",
+        "dom_seg_ter": "Geladeira",
         "qui_sex_sab": "Área traseira da casa"
       },
       "CAMILA": {
@@ -445,7 +445,7 @@
         "qui_sex_sab": "AUSENTE"
       },
       "BELA": {
-        "dom_seg_ter": "Lavanderia",
+        "dom_seg_ter": "Sala e copa",
         "qui_sex_sab": "Armários cozinha"
       }
     }
